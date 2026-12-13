@@ -3,16 +3,10 @@
     "versionCode":  48,
     "releaseDate":  "2026-12-13",
     "classification":  "Feature Update",
-    "releaseName":  "StreamTube \u0026 StreamTube+ v2.0.5",
+    "releaseName":  "StreamTube+ v2.0.5",
     "releaseNotes":  "### New Features\n- Added a **Continue Watching** strip at the top of Home to resume partially watched videos.\n- Added a **Search in playlist...** bar inside Playlist view for filtering large playlists.\n- Added background **WorkManager** periodic update checks (every 12 hours).\n\n### Improvements\n- Improved update notification permission handling before marking a version as notified.",
     "releasePageUrl":  "https://github.com/ashishkr1611/StreamTube-releases/releases/tag/v2.0.5",
     "variants":  {
-                     "ssc":  {
-                                 "fileName":  "StreamTube-2.0.5.apk",
-                                 "downloadUrl":  "https://github.com/ashishkr1611/StreamTube-releases/releases/download/v2.0.5/StreamTube-2.0.5.apk",
-                                 "sha256":  "3e0244e9d5dd9983de16b2cdb7628254739177d6f58ae5f935b621f8513f06e4",
-                                 "sizeBytes":  24268836
-                             },
                      "personal":  {
                                       "fileName":  "StreamTube+-2.0.5.apk",
                                       "downloadUrl":  "https://github.com/ashishkr1611/StreamTube-releases/releases/download/v2.0.5/StreamTube%2B-2.0.5.apk",

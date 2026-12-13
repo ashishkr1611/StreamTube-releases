@@ -1,24 +1,13 @@
-# StreamTube & StreamTube+ Releases
+# StreamTube+ Releases
 
-Official Android APK releases for **StreamTube** and **StreamTube+** — fast, ad-free, AMOLED pitch-black YouTube clients built for distraction-free learning and personalized viewing.
-
-Both apps use separate package IDs and can be installed **side-by-side** on the same Android device without overwriting each other.
-
----
-
-## Editions
-
-| Edition | App Name | Package ID | Best For |
-| :--- | :--- | :--- | :--- |
-| **SSC Study Edition** (`ssc`) | **StreamTube** | `com.streaming.tube` | Focused SSC & competitive exam study (`All SSC`, `GK & GS`, `Parmar SSC`, `Maths`, `English`, `Reasoning`, `Current Affairs`, `PYQ & Mocks`, `Strategy`) + **Study Hub** |
-| **Personalized Edition** (`personal`) | **StreamTube+** *(by Aashu Gupta)* | `com.streaming.tube.personal` | Normal & personalized YouTube feed (`All`, `Music`, `Gaming`, `Tech & Science`, `Entertainment`, `Podcasts`, `Comedy`, `News`, `Sports`) that adapts to your watch history, searches, and bookmarks + topic-based **Up Next** |
+Official Android APK releases for **StreamTube+** *(by Aashu Gupta)* — a fast, ad-free, AMOLED pitch-black YouTube client with a personalized feed that adapts to what you watch, search, and save.
 
 ---
 
 ## Latest Release — v2.0.5 (Build 48)
 
-- **Download StreamTube (SSC):** [StreamTube-2.0.5.apk](https://github.com/ashishkr1611/StreamTube-releases/releases/download/v2.0.5/StreamTube-2.0.5.apk)
-- **Download StreamTube+ (Personalized):** [StreamTube+-2.0.5.apk](https://github.com/ashishkr1611/StreamTube-releases/releases/download/v2.0.5/StreamTube%2B-2.0.5.apk)
+- **Download APK:** [StreamTube+-2.0.5.apk](https://github.com/ashishkr1611/StreamTube-releases/releases/download/v2.0.5/StreamTube%2B-2.0.5.apk)
+- **Package ID:** `com.streaming.tube.personal`
 - **All Releases:** [GitHub Releases](https://github.com/ashishkr1611/StreamTube-releases/releases)
 
 ---
@@ -28,11 +17,13 @@ Both apps use separate package IDs and can be installed **side-by-side** on the 
 ### Theme & UI
 - **AMOLED Pitch-Black Theme (`#000000`):** Pure black background with subtle `#222222` outline borders for crisp contrast and lower battery usage on OLED/AMOLED displays.
 - **Responsive Layouts:** Adaptive UI for both phones and landscape tablets.
-- **Distinct Branding:** **StreamTube+** features a dedicated header signature (`by Aashu Gupta`) and distinct icon border so both apps are easy to tell apart.
+- **Clean Branding:** Dedicated **StreamTube+** header signature (`by Aashu Gupta`) and custom adaptive icon border.
 
-### Feed & Discovery
-- **Personalized Home Feed (StreamTube+):** Starts with India trending videos on a fresh install and automatically tailors recommendations from your watch history, recent searches, and saved bookmarks.
+### Personalized Feed & Discovery
+- **Personalized Home Feed:** Starts with India trending videos on a fresh install and automatically tailors recommendations from your watch history, recent searches, and saved bookmarks.
+- **Category Chips:** Browse `All`, `Music`, `Gaming`, `Tech & Science`, `Entertainment`, `Podcasts`, `Comedy`, `News`, and `Sports`.
 - **Continue Watching Strip:** Horizontal row at the top of the Home screen showing partially watched videos with live progress bars and timestamps for instant resume.
+- **Topic-Based Up Next:** Suggests related videos matching the current video's topic and creator.
 - **Search & Autocomplete:** Fast YouTube search with recent query history and live suggestions (Shorts filtered out for distraction-free browsing).
 - **Channel Pages:** Browse creator videos, playlists, channel details, and subscribe locally.
 
@@ -55,12 +46,12 @@ Both apps use separate package IDs and can be installed **side-by-side** on the 
 - **Sort & Search Inside Playlists:**
   - Sort playlist videos (`Playlist Order`, `Reverse Order`, `Oldest First`, `Newest First`, `Title A-Z`, `Title Z-A`, `Shortest First`, `Longest First`) and sort saved playlists in Library.
   - **Search in playlist...** bar inside playlist view to filter large playlists (40–100+ videos) in real time.
-- **Watch History & Bookmarks:** Track watch time, resume history items, and save favorite videos.
+- **Watch History, Your Activity & Bookmarks:** Track watch time, resume history items, and save favorite videos.
 
 ### Automatic In-App Updates
 - **Launch & Background Checks (`WorkManager`):** Checks `update.json` / GitHub Releases on launch and every **12 hours** in the background when connected to the internet.
 - **System Notification & Dialog:** Posts an **`App Updates`** notification when a new version is published and opens an in-app update dialog (`New Update Available`).
-- **One-Tap Self-Install:** Tap **Update Now** (or **Library -> Check for Updates**) to download the matching APK inside the app with a live progress bar, verify its **SHA-256** checksum, and launch the Android Package Installer directly.
+- **One-Tap Self-Install:** Tap **Update Now** (or **Library -> Check for Updates**) to download `StreamTube+` inside the app with a live progress bar, verify its **SHA-256** checksum, and launch the Android Package Installer directly.
 
 ---
 
